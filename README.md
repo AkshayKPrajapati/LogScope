@@ -3,7 +3,6 @@
 <img
   src="https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png"
   alt="LogScope Logo"
-  width="100"
 />
 
 <br/>
