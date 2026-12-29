@@ -1,76 +1,119 @@
 
-# LogScope
+<div align="center">
 
-<p align="center">
-  <strong>Capture Errors. Track Stack Traces. Simplify Debugging.</strong>
-</p>
+# 🔍 LogScope
 
-<p align="center">
-  An Android error-monitoring and debugging utility built with Flutter.
-</p>
+### Understand Errors. Capture Logs. Fix Faster.
 
-<p align="center">
-  <a href="https://github.com/AkshayKPrajapati/LogScope">
-    GitHub Repository
-  </a> |
-  <a href="https://github.com/AkshayKPrajapati/LogScope/issues">
-    Report Bug
-  </a> |
-  <a href="mailto:infotechdeveloperswork@gmail.com">
-    Contact Developer
-  </a>
-</p>
+**A Flutter-based Android debugging companion designed to capture, organize and share error reports with useful debugging information.**
+
+<br/>
+
+![Flutter](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Android-green?logo=android)
+![Minimum SDK](https://img.shields.io/badge/Android-10%2B-brightgreen)
+![Status](https://img.shields.io/badge/Status-Under%20Development-orange)
+
+</div>
 
 ---
 
-## About LogScope
+## 📌 About LogScope
 
-**LogScope** is an open-source Android application project designed to help developers capture, track, and understand application errors.
+LogScope is an Android-focused debugging application built with Flutter.
 
-It provides useful debugging information such as error messages, exception types, stack traces, timestamps, and screenshot reports.
+It aims to help developers capture application errors, inspect stack traces, maintain local error history and share screenshot-based reports for easier debugging.
 
-The main goal is to make debugging easier and help developers identify and fix application issues efficiently.
+The goal is to make error reporting simple, organized and accessible — without depending on cloud-based crash monitoring services.
 
-### Project Information
+> **Note:** LogScope currently focuses on errors that its own application can observe. Android does not allow ordinary apps unrestricted access to other apps' private crash logs.
 
-| Information | Details |
-|---|---|
-| Project Name | LogScope |
-| Developer | Akshay Prajapati |
-| Platform | Android |
-| Framework | Flutter |
-| Language | Dart |
-| Minimum Android | Android 10 (API 29) |
-| Storage | Local Storage |
-| Project Type | Developer Utility |
+---
 
-## Features
+## ✨ Features
 
-- Error message tracking
-- Exception type identification
-- Stack trace collection
-- Error history dashboard
-- Local offline error storage
-- Notification alerts
-- In-app error dialog
-- PNG screenshot reports
-- Share error reports with developers
-- JSON and TXT export
+### Error Monitoring
+- Capture Flutter framework errors.
+- Capture unhandled Dart errors.
+- Record exception messages and stack traces.
+- Store error timestamps and source information.
 
-**Note:** LogScope V1 primarily monitors errors within its own application process. Android does not provide unrestricted access to other applications' private crash logs.
+### Error Management
+- View recorded error history.
+- Open individual error details.
+- Store reports locally on the device.
+- Maintain a limited local error history.
 
-## Technology Stack
+### Screenshot Reports
+- Capture a screenshot of the error details screen.
+- Save reports in PNG format.
+- Share screenshots using Android's share interface.
+
+### Notifications
+- Local error notifications.
+- In-app error dialog for supported events.
+
+### Privacy
+- Local-first data storage.
+- No Firebase crash monitoring.
+- No third-party crash monitoring backend.
+- No root or Shizuku dependency.
+
+---
+
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Flutter | Application Framework |
-| Dart | Programming Language |
-| Android SDK | Android Platform |
-| Local JSON Storage | Error Reports |
+| Flutter | Application UI |
+| Dart | Application logic |
+| Android | Target platform |
+| Local JSON Storage | Error report storage |
 | Flutter Local Notifications | Notifications |
-| PNG | Screenshot Reports |
+| Path Provider | Local file access |
+| Share Plus | Sharing reports |
 
-## Project Structure
+---
+
+## 📱 Application Overview
+
+The planned LogScope workflow:
+
+```text
+        Application Error
+               |
+               ▼
+       Error Capture Layer
+               |
+               ▼
+       Error Information
+       ├── Exception Type
+       ├── Error Message
+       ├── Stack Trace
+       ├── Timestamp
+       └── Source Details
+               |
+               ▼
+        Local Storage
+               |
+        ┌──────┴──────┐
+        ▼             ▼
+   Error History   Notification
+        |
+        ▼
+   Error Details
+        |
+        ▼
+   Screenshot Report
+        |
+        ▼
+       Share
+```
+
+---
+
+## 📂 Project Structure
 
 ```text
 LogScope/
@@ -79,6 +122,7 @@ LogScope/
 │
 ├── lib/
 │   ├── main.dart
+│   │
 │   └── src/
 │       ├── crash_store.dart
 │       ├── notification_service.dart
@@ -89,224 +133,185 @@ LogScope/
 ├── pubspec.yaml
 ├── analysis_options.yaml
 ├── README.md
-├── BRD.md
-└── TRD.md
+└── LICENSE
 ```
 
-## Installation & Setup
+---
 
-### Prerequisites
+## ⚙️ Installation & Setup
 
-Before starting, install:
+### 1. Requirements
+
+Install the following tools:
 
 - Flutter SDK
+- Dart SDK
 - Android Studio
 - Android SDK
 - Git
 
-Check Flutter installation:
-
-```bash
-flutter doctor
-```
-
-### 1. Clone Repository
+### 2. Clone Repository
 
 ```bash
 git clone https://github.com/AkshayKPrajapati/LogScope.git
 ```
 
-### 2. Open Project
+### 3. Open Project
 
 ```bash
 cd LogScope
 ```
 
-### 3. Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 flutter pub get
 ```
 
-### 4. Run Application
+### 5. Check Flutter Environment
+
+```bash
+flutter doctor
+```
+
+### 6. Run Application
 
 ```bash
 flutter run
 ```
 
-### 5. Analyze Project
-
-```bash
-flutter analyze
-```
-
-### 6. Build APK
-
-```bash
-flutter build apk --release
-```
-
-### 7. Build Play Store App Bundle
-
-```bash
-flutter build appbundle --release
-```
-
-*Run these commands after the Flutter source project and pubspec.yaml have been added to the repository.*
-
-## Open Source Contribution
-
-Contributions are welcome! ❤️
-
-LogScope is intended to grow with the help of the developer community.
-
-You can contribute by:
-
-- Reporting bugs
-- Suggesting new features
-- Improving application performance
-- Fixing existing issues
-- Improving documentation
-- Submitting Pull Requests
-- Testing on different Android devices
-
-### How to Contribute
-
-**Step 1:** Fork this repository.
-
-**Step 2:** Clone your fork.
-
-```bash
-git clone https://github.com/YOUR_USERNAME/LogScope.git
-```
-
-**Step 3:** Create a new branch.
-
-```bash
-git checkout -b feature/your-feature
-```
-
-**Step 4:** Make your changes.
-
-**Step 5:** Commit your changes.
-
-```bash
-git add .
-git commit -m "Add: your feature description"
-```
-
-**Step 6:** Push your branch.
-
-```bash
-git push origin feature/your-feature
-```
-
-**Step 7:** Open a Pull Request on GitHub.
-
-### Contribution Guidelines
-
-- Follow Flutter and Dart coding standards.
-- Write clean and maintainable code.
-- Test changes before submitting.
-- Provide clear descriptions in Pull Requests.
-- Avoid duplicate issues.
-- Never commit API keys, passwords or sensitive information.
-- Remove personal information from screenshots and logs before sharing.
-
-## Bug Reports & Feature Requests
-
-Found a bug or have an idea?
-
-Please create a GitHub Issue:
-
-https://github.com/AkshayKPrajapati/LogScope/issues
-
-Include:
-
-1. Bug description
-2. Steps to reproduce
-3. Expected behaviour
-4. Actual behaviour
-5. Android version
-6. Flutter version
-7. Error message or sanitized stack trace
-8. Screenshot, if available
-
-## Sponsor LogScope
-
-If you find LogScope useful and want to support its development, consider sponsoring the project.
-
-Your support can help with:
-
-- Continuous development
-- New features
-- Testing and improvements
-- Documentation
-- Open-source maintenance
-
-### GitHub Sponsors
-
-<a href="https://github.com/sponsors/AkshayKPrajapati">
-  Sponsor This Project ❤️
-</a>
-
-If GitHub Sponsors is not enabled yet, you can still support the project through contributions, bug reports and sharing.
-
-## Roadmap
-
-- [x] Initial Flutter project structure
-- [x] Basic error capture implementation
-- [x] Local error report storage
-- [x] Notification integration
-- [x] Screenshot report functionality
-- [ ] Full scrollable stack trace screenshot
-- [ ] Advanced error filtering
-- [ ] Improved report management
-- [ ] Automated testing
-- [ ] Android device compatibility testing
-- [ ] Google Play Store release
-
-*Roadmap status should be updated as features are implemented and verified.*
-
-## Privacy & Security
-
-LogScope is designed with local-first error storage.
-
-- No Firebase-based crash monitoring.
-- No remote crash-monitoring service.
-- Error reports are intended to remain on the device.
-- Users should review reports before sharing.
-
-Error messages and stack traces may contain sensitive information. Always remove passwords, tokens, personal data and confidential information before sharing reports.
-
-A complete Privacy Policy will be provided before public release.
-
-## License
-
-The repository's license is yet to be finalized.
-
-A suitable open-source license will be added before the project is presented as officially licensed open source.
-
-Until then, please do not assume unrestricted permission to reuse, modify or redistribute the source code.
-
-## Developer & Maintainer
-
-**Akshay Prajapati**
-
-Creator and Maintainer of LogScope
-
-- **Email:** infotechdeveloperswork@gmail.com
-- **GitHub:** https://github.com/AkshayKPrajapati
-- **Repository:** https://github.com/AkshayKPrajapati/LogScope
-
-For collaboration, suggestions, contributions and development discussions, feel free to contact me.
+**Note:** These commands assume the Flutter source code and Android project files have been committed to the repository.
 
 ---
 
-<p align="center">
-  Made with ❤️ for the Developer Community.
-</p>
+## 🧪 Testing
 
-<p align="center">
-  <strong>LogScope — Making Debugging Easier.</strong>
-</p>
+Before a release, verify:
+
+- [ ] Flutter framework error capture
+- [ ] Unhandled Dart error capture
+- [ ] Stack trace recording
+- [ ] Local report persistence
+- [ ] Notification delivery
+- [ ] Error details screen
+- [ ] PNG screenshot generation
+- [ ] Screenshot sharing
+- [ ] Android 10+ compatibility
+
+---
+
+## 🗺️ Roadmap
+
+### Version 1 — Core Foundation
+
+- [x] Flutter application foundation
+- [x] Basic error capture implementation
+- [x] Local JSON report storage
+- [x] Error history interface
+- [x] Error details interface
+- [x] PNG screenshot sharing implementation
+
+### Future Improvements
+
+- [ ] Advanced error filtering
+- [ ] Search error reports
+- [ ] Improved screenshot capture for long reports
+- [ ] Export reports as PDF
+- [ ] Improved notification navigation
+- [ ] More Android system-level diagnostic information
+- [ ] Additional device compatibility testing
+
+*Checklist items describe the current starter implementation and planned work; device-level validation is still required.*
+
+---
+
+## 🔐 Privacy & Security
+
+LogScope is designed with a local-first approach.
+
+- Error reports are stored locally.
+- No cloud crash-reporting service is required.
+- No root access is required.
+- No Shizuku integration is required.
+- Users can share reports when they choose.
+
+LogScope does not claim unrestricted monitoring of other applications.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions and bug reports are welcome.
+
+### How to Contribute
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Test your changes.
+5. Submit a Pull Request.
+
+```bash
+git checkout -b feature/your-feature
+git add .
+git commit -m "Add your feature"
+git push origin feature/your-feature
+```
+
+---
+
+## 🐛 Report a Bug
+
+Found a problem or have an idea?
+
+Please open an issue:
+
+[Create a GitHub Issue](https://github.com/AkshayKPrajapati/LogScope/issues)
+
+Include:
+- Android version
+- Device model
+- Steps to reproduce
+- Expected behaviour
+- Actual behaviour
+- Error screenshot or stack trace, if available
+
+---
+
+## 👨‍💻 Developer
+
+**Akshay Prajapati**
+
+- GitHub: [@AkshayKPrajapati](https://github.com/AkshayKPrajapati)
+- Email: infotechdeveloperswork@gmail.com
+
+---
+
+## ⭐ Support the Project
+
+If you find LogScope useful:
+
+- Give the repository a ⭐ Star.
+- Report bugs and suggest improvements.
+- Share the project with developers.
+- Contribute to the project.
+
+---
+
+## 📄 License
+
+The project license has not yet been finalized.
+
+Until a license is added to this repository, do not assume that unrestricted reuse, redistribution or modification is permitted.
+
+---
+
+<div align="center">
+
+### LogScope
+
+**Made for developers who want to understand errors and debug better.**
+
+⭐ Star the repository if you support the project.
+
+</div>
