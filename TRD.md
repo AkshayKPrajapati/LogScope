@@ -434,7 +434,7 @@ A V1 feature is done only when:
 
 **Project owner:** Akshay Prajapati  
 **Repository:** https://github.com/AkshayKPrajapati/LogScope  
-**Contact:** infotechdeveloperswork@gmail.com
+**Contact:** akshayprajapatipro@gmail.com
 
 ---
 
