@@ -1,15 +1,9 @@
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png" alt="LogScope Logo" width="180"/>
-
 # 🔍 LogScope
 
 ### Understand Errors. Capture Logs. Fix Faster.
 
-**A Flutter-based Android debugging companion designed to capture, organize, and share error reports with useful debugging information.**
-
-<br/>
+**LogScope** is a Flutter-based Android debugging companion designed to capture, organize, analyze, and share application error reports with useful debugging information.
 
 ![Flutter](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white)
@@ -17,7 +11,7 @@
 ![Minimum SDK](https://img.shields.io/badge/Android-10%2B-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Under%20Development-orange)
 
-</div>
+![LogScope Logo](https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png)
 
 ---
 
@@ -25,11 +19,11 @@
 
 LogScope is an Android-focused debugging application built with Flutter.
 
-It helps developers capture application errors, inspect stack traces, maintain local error history, and share screenshot-based reports for easier debugging.
+It aims to help developers capture application errors, inspect stack traces, maintain local error history, and share screenshot-based reports for easier debugging.
 
-The goal is to make error reporting simple, organized, and accessible without depending on cloud-based crash monitoring services.
+The primary goal is to make error reporting simple, organized, and accessible without depending on cloud-based crash monitoring services.
 
-> **Note:** LogScope currently focuses on errors that its own application can observe. Android does not allow ordinary apps unrestricted access to other apps' private crash logs.
+> **Important:** LogScope currently focuses on errors that its own application can observe. Android does not allow ordinary applications unrestricted access to other apps' private crash logs.
 
 ---
 
@@ -60,12 +54,13 @@ The goal is to make error reporting simple, organized, and accessible without de
 - Local error notifications.
 - In-app error dialogs for supported events.
 
-### 🔐 Privacy
+### 🔐 Privacy & Security
 
 - Local-first data storage.
 - No Firebase crash monitoring.
 - No third-party crash monitoring backend.
-- No root or Shizuku dependency.
+- No root access required.
+- No Shizuku dependency.
 
 ---
 
@@ -86,34 +81,34 @@ The goal is to make error reporting simple, organized, and accessible without de
 ## 📱 Application Workflow
 
 ```text
-        Application Error
-               |
-               ▼
-       Error Capture Layer
-               |
-               ▼
-        Error Information
-        ├── Exception Type
-        ├── Error Message
-        ├── Stack Trace
-        ├── Timestamp
-        └── Source Details
-               |
-               ▼
-         Local Storage
-               |
-        ┌──────┴──────┐
-        ▼             ▼
-   Error History  Notification
-        |
-        ▼
-    Error Details
-        |
-        ▼
-  Screenshot Report
-        |
-        ▼
-       Share
+          Application Error
+                  |
+                  ▼
+          Error Capture Layer
+                  |
+                  ▼
+           Error Information
+           ├── Exception Type
+           ├── Error Message
+           ├── Stack Trace
+           ├── Timestamp
+           └── Source Details
+                  |
+                  ▼
+            Local Storage
+                  |
+           ┌──────┴──────┐
+           ▼             ▼
+      Error History  Notification
+           |
+           ▼
+       Error Details
+           |
+           ▼
+     Screenshot Report
+           |
+           ▼
+          Share
 ```
 
 ---
@@ -145,9 +140,9 @@ LogScope/
 
 ## ⚙️ Installation & Setup
 
-### 1. Requirements
+### Prerequisites
 
-Install the following tools:
+Make sure you have installed:
 
 - Flutter SDK
 - Dart SDK
@@ -155,37 +150,37 @@ Install the following tools:
 - Android SDK
 - Git
 
-### 2. Clone Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/AkshayKPrajapati/LogScope.git
 ```
 
-### 3. Open Project
+### 2. Navigate to the Project
 
 ```bash
 cd LogScope
 ```
 
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 flutter pub get
 ```
 
-### 5. Check Flutter Environment
+### 4. Check Flutter Environment
 
 ```bash
 flutter doctor
 ```
 
-### 6. Run Application
+### 5. Run the Application
 
 ```bash
 flutter run
 ```
 
-> **Note:** These commands assume the Flutter source code and Android project files have been committed to the repository.
+> These commands assume the Flutter source code and Android project files are committed to the repository.
 
 ---
 
@@ -225,6 +220,8 @@ Before a release, verify the following:
 - [ ] Improved notification navigation
 - [ ] More Android system-level diagnostic information
 - [ ] Additional device compatibility testing
+- [ ] Advanced debugging capabilities
+- [ ] More device compatibility improvements
 
 *Checklist items describe the current starter implementation and planned work. Device-level validation is still required.*
 
@@ -232,15 +229,60 @@ Before a release, verify the following:
 
 ## 🔐 Privacy & Security
 
-LogScope is designed with a local-first approach.
+LogScope follows a local-first approach to data management.
 
 - Error reports are stored locally.
 - No cloud crash-reporting service is required.
 - No root access is required.
 - No Shizuku integration is required.
-- Users can share reports whenever they choose.
+- Users control when and where they share reports.
 
 LogScope does not claim unrestricted monitoring of other applications.
+
+---
+
+## 💖 Sponsorship & Support
+
+### Help Us Build LogScope!
+
+LogScope is an independent development project. Building and maintaining a useful debugging platform requires development resources, infrastructure, testing devices, and ongoing maintenance.
+
+We welcome individuals, developers, companies, organizations, and technology partners who are interested in supporting the project.
+
+Your sponsorship can help us improve LogScope, introduce new features, and make the application more reliable and accessible to developers.
+
+### 🤝 Areas Where You Can Help
+
+| Sponsorship Area | How Your Support Helps |
+|---|---|
+| 🗄️ Database | Database hosting, storage, and management infrastructure |
+| 🌐 Domain | Domain registration and renewal |
+| ☁️ Hosting | Cloud hosting, servers, and deployment infrastructure |
+| 💰 Financial Support | Development costs, maintenance, and operational expenses |
+| 🖥️ Infrastructure | Cloud resources, APIs, and development tools |
+| 📱 Testing Devices | Android devices for compatibility and performance testing |
+| 🔧 Development Tools | Software licenses, subscriptions, and developer tools |
+| 🚀 Project Development | Supporting new features, improvements, and future releases |
+| 📢 Marketing & Promotion | Helping increase project visibility and developer adoption |
+| 🤝 Technical Collaboration | Development contributions, technical guidance, and partnerships |
+
+### Why Sponsor LogScope?
+
+- Support an independent developer project.
+- Help improve Android debugging tools.
+- Contribute to open development and innovation.
+- Help maintain infrastructure and development resources.
+- Become part of the project's growth journey.
+
+### Interested in Sponsoring?
+
+If you or your organization would like to sponsor LogScope through financial contributions, infrastructure, services, technical resources, or other forms of support, please contact us.
+
+**Email:** [alkshayprajapatipro@gmail.com](mailto:alkshayprajapatipro@gmail.com)
+
+We appreciate every contribution, whether financial, technical, or through resources and services.
+
+> Every bit of support helps us build something better for the developer community. ❤️
 
 ---
 
@@ -273,7 +315,7 @@ Please open an issue:
 
 [Create a GitHub Issue](https://github.com/AkshayKPrajapati/LogScope/issues)
 
-Include:
+When reporting a bug, please include:
 
 - Android version
 - Device model
@@ -297,10 +339,13 @@ Include:
 
 If you find LogScope useful:
 
-- Give the repository a ⭐ Star.
-- Report bugs and suggest improvements.
-- Share the project with developers.
-- Contribute to the project.
+- ⭐ Star this repository.
+- 🐛 Report bugs and suggest improvements.
+- 📢 Share the project with other developers.
+- 🤝 Contribute to development.
+- 💖 Consider sponsoring the project.
+
+Every star, contribution, and sponsorship helps LogScope grow.
 
 ---
 
@@ -312,12 +357,4 @@ Until a license is added to this repository, do not assume that unrestricted reu
 
 ---
 
-<div align="center">
-
-### 🔍 LogScope
-
-**Made for developers who want to understand errors and debug better.**
-
-⭐ Star the repository if you support the project.
-
-</div>
+**LogScope — Made for developers who want to understand errors and debug better.**
