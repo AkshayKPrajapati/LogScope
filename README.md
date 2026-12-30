@@ -11,7 +11,7 @@
 ![Minimum SDK](https://img.shields.io/badge/Android-10%2B-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Under%20Development-orange)
 
-![LogScope Logo](https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png)
+![LogScope Logo](https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/app_banner.png)
 
 ---
 
