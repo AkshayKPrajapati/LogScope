@@ -1,20 +1,13 @@
+
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png"
-  alt="LogScope Logo"
-/>
-
-<br/>
-
-</div>
-<div align="center">
+<img src="https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png" alt="LogScope Logo" width="180"/>
 
 # 🔍 LogScope
 
 ### Understand Errors. Capture Logs. Fix Faster.
 
-**A Flutter-based Android debugging companion designed to capture, organize and share error reports with useful debugging information.**
+**A Flutter-based Android debugging companion designed to capture, organize, and share error reports with useful debugging information.**
 
 <br/>
 
@@ -32,9 +25,9 @@
 
 LogScope is an Android-focused debugging application built with Flutter.
 
-It aims to help developers capture application errors, inspect stack traces, maintain local error history and share screenshot-based reports for easier debugging.
+It helps developers capture application errors, inspect stack traces, maintain local error history, and share screenshot-based reports for easier debugging.
 
-The goal is to make error reporting simple, organized and accessible — without depending on cloud-based crash monitoring services.
+The goal is to make error reporting simple, organized, and accessible without depending on cloud-based crash monitoring services.
 
 > **Note:** LogScope currently focuses on errors that its own application can observe. Android does not allow ordinary apps unrestricted access to other apps' private crash logs.
 
@@ -42,28 +35,33 @@ The goal is to make error reporting simple, organized and accessible — without
 
 ## ✨ Features
 
-### Error Monitoring
+### 🔍 Error Monitoring
+
 - Capture Flutter framework errors.
 - Capture unhandled Dart errors.
 - Record exception messages and stack traces.
 - Store error timestamps and source information.
 
-### Error Management
+### 📋 Error Management
+
 - View recorded error history.
 - Open individual error details.
 - Store reports locally on the device.
 - Maintain a limited local error history.
 
-### Screenshot Reports
-- Capture a screenshot of the error details screen.
+### 📸 Screenshot Reports
+
+- Capture screenshots of error detail screens.
 - Save reports in PNG format.
 - Share screenshots using Android's share interface.
 
-### Notifications
-- Local error notifications.
-- In-app error dialog for supported events.
+### 🔔 Notifications
 
-### Privacy
+- Local error notifications.
+- In-app error dialogs for supported events.
+
+### 🔐 Privacy
+
 - Local-first data storage.
 - No Firebase crash monitoring.
 - No third-party crash monitoring backend.
@@ -85,9 +83,7 @@ The goal is to make error reporting simple, organized and accessible — without
 
 ---
 
-## 📱 Application Overview
-
-The planned LogScope workflow:
+## 📱 Application Workflow
 
 ```text
         Application Error
@@ -96,25 +92,25 @@ The planned LogScope workflow:
        Error Capture Layer
                |
                ▼
-       Error Information
-       ├── Exception Type
-       ├── Error Message
-       ├── Stack Trace
-       ├── Timestamp
-       └── Source Details
+        Error Information
+        ├── Exception Type
+        ├── Error Message
+        ├── Stack Trace
+        ├── Timestamp
+        └── Source Details
                |
                ▼
-        Local Storage
+         Local Storage
                |
         ┌──────┴──────┐
         ▼             ▼
-   Error History   Notification
+   Error History  Notification
         |
         ▼
-   Error Details
+    Error Details
         |
         ▼
-   Screenshot Report
+  Screenshot Report
         |
         ▼
        Share
@@ -189,13 +185,13 @@ flutter doctor
 flutter run
 ```
 
-**Note:** These commands assume the Flutter source code and Android project files have been committed to the repository.
+> **Note:** These commands assume the Flutter source code and Android project files have been committed to the repository.
 
 ---
 
 ## 🧪 Testing
 
-Before a release, verify:
+Before a release, verify the following:
 
 - [ ] Flutter framework error capture
 - [ ] Unhandled Dart error capture
@@ -230,7 +226,7 @@ Before a release, verify:
 - [ ] More Android system-level diagnostic information
 - [ ] Additional device compatibility testing
 
-*Checklist items describe the current starter implementation and planned work; device-level validation is still required.*
+*Checklist items describe the current starter implementation and planned work. Device-level validation is still required.*
 
 ---
 
@@ -242,7 +238,7 @@ LogScope is designed with a local-first approach.
 - No cloud crash-reporting service is required.
 - No root access is required.
 - No Shizuku integration is required.
-- Users can share reports when they choose.
+- Users can share reports whenever they choose.
 
 LogScope does not claim unrestricted monitoring of other applications.
 
@@ -250,7 +246,7 @@ LogScope does not claim unrestricted monitoring of other applications.
 
 ## 🤝 Contributing
 
-Contributions, suggestions and bug reports are welcome.
+Contributions, suggestions, and bug reports are welcome.
 
 ### How to Contribute
 
@@ -278,6 +274,7 @@ Please open an issue:
 [Create a GitHub Issue](https://github.com/AkshayKPrajapati/LogScope/issues)
 
 Include:
+
 - Android version
 - Device model
 - Steps to reproduce
@@ -292,7 +289,7 @@ Include:
 **Akshay Prajapati**
 
 - GitHub: [@AkshayKPrajapati](https://github.com/AkshayKPrajapati)
-- Email: infotechdeveloperswork@gmail.com
+- Email: [alkshayprajapatipro@gmail.com](mailto:alkshayprajapatipro@gmail.com)
 
 ---
 
@@ -311,13 +308,13 @@ If you find LogScope useful:
 
 The project license has not yet been finalized.
 
-Until a license is added to this repository, do not assume that unrestricted reuse, redistribution or modification is permitted.
+Until a license is added to this repository, do not assume that unrestricted reuse, redistribution, or modification is permitted.
 
 ---
 
 <div align="center">
 
-### LogScope
+### 🔍 LogScope
 
 **Made for developers who want to understand errors and debug better.**
 
