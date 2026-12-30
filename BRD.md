@@ -1,3 +1,6 @@
+
+![LogScope Logo](https://raw.githubusercontent.com/AkshayKPrajapati/LogScope/refs/heads/main/file_000000004cd492119062ff7bca9012ac.png)
+
 # LogScope — Business Requirements Document (BRD)
 
 **Document:** BRD  
@@ -280,7 +283,7 @@ The following should be finalized during technical design:
 
 **Project owner:** Akshay Prajapati  
 **Repository:** https://github.com/AkshayKPrajapati/LogScope  
-**Contact:** infotechdeveloperswork@gmail.com
+**Contact:** akshayrajapatipro@gmail.com
 
 ---
 
