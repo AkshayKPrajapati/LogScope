@@ -1,4 +1,4 @@
-package com.example.logscope
+package com.app.logscope
 
 import io.flutter.embedding.android.FlutterActivity
 
